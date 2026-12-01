@@ -59,6 +59,7 @@ h1 { margin-bottom: 24px; font-size: clamp(3rem, 7vw, 6.5rem); line-height: .98;
 .game-card.featured > img { background: #273d4b; }
 .letter-icon { display: grid; place-items: center; color: white; font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 900; letter-spacing: -.08em; }
 .time-echo .letter-icon { background: linear-gradient(145deg, #44385d, #786aa2); }
+.plain-card .letter-icon { background: linear-gradient(145deg, #2f5d62, #6fa59b); }
 .merge-card .letter-icon { background: linear-gradient(145deg, #bf653f, #ecb34f); }
 .card-copy { padding: 24px; }
 .meta { min-height: 24px; margin-bottom: 10px; color: var(--muted); font-size: .78rem; font-weight: 750; letter-spacing: .04em; }
